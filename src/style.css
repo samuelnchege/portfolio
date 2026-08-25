@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+.overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 60;
+	height: 0;
+	overflow: hidden;
+	background: rgb(2 6 23 / 98%);
+	transition: height 0.3s ease;
+}
+
+.overlay-content {
+	display: flex;
+	height: 100%;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 1.5rem;
+}
+
+.overlay-content a {
+	color: rgb(203 213 225);
+	font-size: 1.25rem;
+	text-decoration: none;
+}
+
+.overlay-content a:hover {
+	color: rgb(94 234 212);
+}
+
+.closebtn {
+	position: absolute;
+	top: 1rem;
+	right: 1.25rem;
+	border: 0;
+	background: transparent;
+	cursor: pointer;
+}

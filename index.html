@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Samuel Nchege | Portfolio</title>
+    <link rel="icon" href="favicon (1).ico" />
+    <meta name="description" content="Explore the portfolio of Samuel Nchege, a Web Developer specializing in React, Node.js, and cloud architecture. Also, a Virtual Assistant.View recent web apps and projects.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@3.0.0-beta.6/dist/aos.css" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  </head>
+  <body class="bg-slate-950 text-slate-100">
+    <div class="fixed inset-x-0 top-0 z-50 border-b border-slate-800 bg-slate-950/95 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+        <a href="#home" class="flex items-center gap-3 text-xl font-semibold tracking-tight text-teal-300">
+          <!-- <img id="logo" src="/images/MY LOGO.png" alt="logo" class="h-10 w-10 object-contain" /> -->
+          <span>SAMUEL NCHEGE</span>
+        </a>
+        <div class="hidden md:flex items-center gap-4">
+          <a href="#home" class="nav-link text-sm text-slate-300 hover:text-teal-300">Home</a>
+          <a href="#about" class="nav-link text-sm text-slate-300 hover:text-teal-300">About</a>
+          <a href="#skills" class="nav-link text-sm text-slate-300 hover:text-teal-300">Skills</a>
+          <a href="#projects" class="nav-link text-sm text-slate-300 hover:text-teal-300">Projects</a>
+          <a href="#contact" class="nav-link text-sm text-slate-300 hover:text-teal-300">Contact</a>
+        </div>
+        <button class="md:hidden rounded-full border border-slate-700 px-3 py-2 text-slate-300 transition hover:border-teal-300 hover:text-teal-300" onclick="openNav()">
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <div id="myNav" class="overlay">
+      <button class="closebtn text-4xl text-slate-100" onclick="closeNav()">&times;</button>
+      <div class="overlay-content">
+        <a onclick="closeNav()" href="#home" class="nav-link">Home</a>
+        <a onclick="closeNav()" href="#about" class="nav-link">About</a>
+        <a onclick="closeNav()" href="#skills" class="nav-link">Skills</a>
+        <a onclick="closeNav()" href="#projects" class="nav-link">Projects</a>
+        <a onclick="closeNav()" href="#contact" class="nav-link">Contact</a>
+      </div>
+    </div>
+
+    <main class="relative pt-28">
+      <section id="home" class="mx-auto max-w-6xl px-4 py-16 text-center" data-aos="fade-up">
+        <div class="grid gap-12 md:grid-cols-[320px_1fr] md:items-center">
+          <div class="mx-auto">
+            <img id="profilePicture" src="/images/sam.png" alt="Samuel Nchege" class="mx-auto w-72 rounded-full border border-teal-500/50 shadow-[0_25px_75px_rgba(20,184,166,0.25)]" />
+          </div>
+          <div class="space-y-6 text-left md:text-left">
+            <p class="text-sm uppercase tracking-[0.45em] text-teal-300">Hi, I'm Samuel</p>
+            <h1 class="text-4xl font-semibold tracking-tight text-slate-100 sm:text-5xl">Modern Web Developer & Virtual Assistant</h1>
+            <p class="max-w-2xl text-slate-300">I build responsive websites and offer administrative support for businesses that want a polished online presence.</p>
+            <div class="flex flex-col items-center gap-3 sm:flex-row sm:items-start">
+              <a class="inline-flex items-center justify-center rounded-full bg-teal-400 px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-teal-500/20 transition hover:-translate-y-0.5 hover:bg-teal-300" href="https://www.linkedin.com/in/samuel-nchege" target="_blank" rel="noreferrer">Hire Me</a>
+              <button class="inline-flex items-center justify-center rounded-full border border-slate-700 px-6 py-3 text-sm text-slate-200 transition hover:border-teal-300 hover:text-teal-300" onclick="downloadResume()">Download Resume</button>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-4 text-slate-300 md:justify-start">
+              <a href="https://github.com/futuristsamm" target="_blank" rel="noreferrer" class="transition hover:text-teal-300">GitHub</a>
+              <a href="https://www.linkedin.com/in/samuel-nchege" target="_blank" rel="noreferrer" class="transition hover:text-teal-300">LinkedIn</a>
+              <a href="https://discord.com/invite/tjtKZy3y" target="_blank" rel="noreferrer" class="transition hover:text-teal-300">Discord</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="mx-auto max-w-6xl px-4 py-16" data-aos="fade-right">
+        <div class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-xl shadow-slate-950/20">
+          <div class="mb-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+            <h2 class="text-3xl font-semibold text-slate-100">About Me</h2>
+            <span class="rounded-full bg-teal-500/15 px-3 py-1 text-sm text-teal-300">Profile</span>
+          </div>
+          <p class="mb-6 leading-8 text-slate-300">
+            A <strong class="text-teal-300">Web Developer</strong> with strong front-end experience and growing back-end skills. I build responsive, modern websites and digital tools that help businesses stand out online.
+          </p>
+          <p class="mb-6 leading-8 text-slate-300">
+            As a <strong class="text-teal-300">Virtual Assistant</strong>, I support teams with email management, scheduling, research, travel planning, content preparation, and customer service so clients can focus on what matters most.
+          </p>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-2xl bg-slate-950/70 p-5">
+              <p class="text-sm uppercase tracking-[0.35em] text-slate-500">Phone</p>
+              <p class="mt-2 text-lg font-medium text-slate-100"><a href="tel:+2349032631682" class="text-blue-500 hover:underline">
+              +2349032631682
+            </a></p>
+            </div>
+            <div class="rounded-2xl bg-slate-950/70 p-5">
+              <p class="text-sm uppercase tracking-[0.35em] text-slate-500">Email</p>
+              <p class="mt-2 text-lg font-medium text-slate-100"><a href="mailto:nchegesamuel@gmail.com" class="text-blue-500 hover:underline">
+              nchegesamuel@gmail.com
+            </a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="mx-auto max-w-6xl px-4 py-16" data-aos="fade-left">
+        <div class="grid gap-8 lg:grid-cols-2">
+          <div class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-xl shadow-slate-950/20">
+            <h3 class="mb-6 text-2xl font-semibold text-slate-100">Web Development</h3>
+            <div class="flex flex-wrap items-center gap-4">
+              <img src="/images/html-js.png" alt="HTML CSS JS" class="h-16 w-auto rounded-2xl bg-slate-950 p-2 shadow" />
+              <img src="/images/bootstrap.png" alt="Bootstrap" class="h-12 w-auto" />
+              <img src="/images/tailwind.png" alt="Tailwind" class="h-12 w-auto" />
+              <img src="/images/react-js.png" alt="React" class="h-12 w-auto" />
+              <img src="/images/next-js.png" alt="Next.js" class="h-12 w-auto" />
+              <img src="/images/node-js.png" alt="Node.js" class="h-14 w-auto" />
+              <img src="/images/mongodb.png" alt="MongoDB" class="h-14 w-auto" />
+            </div>
+          </div>
+          <div class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-xl shadow-slate-950/20">
+            <h3 class="mb-6 text-2xl font-semibold text-slate-100">Virtual Assistant</h3>
+            <ul class="list-disc space-y-3 pl-5 text-slate-300">
+              <li>Managing inbox and calendar</li>
+              <li>Data entry & expense tracking</li>
+              <li>Creating slides & presentations</li>
+              <li>Scheduling and travel booking</li>
+              <li>Research and customer support</li>
+              <li>Admin coordination and follow-up</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Section -->
+      <section id="projects" class="mx-auto max-w-6xl px-4 py-16" data-aos="fade-up">
+        <div class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-xl shadow-slate-950/20">
+          <div class="mb-8 flex items-center justify-between">
+            <h2 class="text-3xl font-semibold text-slate-100">Projects</h2>
+            <span class="rounded-full bg-teal-500/15 px-3 py-1 text-sm text-teal-300">Work</span>
+          </div>
+          
+          <!-- Projects Grid -->
+          <div id="projects-container" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            
+            <!-- Project Card 1 -->
+            <div class="group rounded-2xl border border-slate-700 bg-slate-950/50 overflow-hidden hover:border-teal-400 transition">
+              <div class="relative h-48 w-full overflow-hidden bg-slate-900">
+                <img src="/images/projLms.png" alt="Project 1" class="h-full w-full object-cover group-hover:scale-110 transition duration-300"/>
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between mb-3">
+                  <h3 class="text-lg font-semibold text-slate-100">Enterprise Learning Management System (LMS)</h3>
+                  <a href="#" target="_blank" rel="noreferrer" class="text-teal-400 hover:text-teal-300 transition flex-shrink-0">
+                    <i>In Progress</i> 
+                    <!-- <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                    </svg> -->
+                  </a>
+                </div>
+                <p class="text-sm text-slate-300 leading-relaxed">A modern Learning Management System (LMS) for managing courses, structured learning, assessments, and learner progress</p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">React</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">Tailwind CSS</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">Node.js</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">MongoDB</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">JWT Authentication</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">Cloudinary</span>
+                  
+
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="group rounded-2xl border border-slate-700 bg-slate-950/50 overflow-hidden hover:border-teal-400 transition">
+              <div class="relative h-48 w-full overflow-hidden bg-slate-900">
+                <img src="/images/projCroil.png" alt="Project 1" class="h-full w-full object-cover group-hover:scale-110 transition duration-300" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between mb-3">
+                  <h3 class="text-lg font-semibold text-slate-100">CROIL Market - E-commerce Platform</h3>
+                  <a href="https://croil-market.vercel.app/" target="_blank" rel="noreferrer" class="text-teal-400 hover:text-teal-300 transition flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                    </svg>
+                  </a>
+                </div>
+                <p class="text-sm text-slate-300 leading-relaxed">Developed a modern e-commerce platform with a responsive storefront and an admin dashboard for efficient product, order, and delivery management.</p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">React</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">Tailwind</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">Node.js</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">MongoDB</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="group rounded-2xl border border-slate-700 bg-slate-950/50 overflow-hidden hover:border-teal-400 transition">
+              <div class="relative h-48 w-full overflow-hidden bg-slate-900">
+                <img src="/images/projTesla.png" alt="Project 3" class="h-full w-full object-cover group-hover:scale-110 transition duration-300" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between mb-3">
+                  <h3 class="text-lg font-semibold text-slate-100">Tesla Landing Page Clone</h3>
+                  <a href="https://teslatailwindproject.vercel.app/" target="_blank" rel="noreferrer" class="text-teal-400 hover:text-teal-300 transition flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                    </svg>
+                  </a>
+                </div>
+                <p class="text-sm text-slate-300 leading-relaxed">Recreated Tesla's landing page to practice Tailwind CSS, focusing on responsive design, clean layouts, and a pixel-perfect user interface.</p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">HTML</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">Tailwind CSS</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">Javascript</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">Git & GitHub</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Additional projects hidden by default - add more cards here as needed -->
+            <div class="project-card-hidden group rounded-2xl border border-slate-700 bg-slate-950/50 overflow-hidden hover:border-teal-400 transition hidden">
+              <div class="relative h-48 w-full overflow-hidden bg-slate-900">
+                <img src="/images/projGoody.png" alt="Project 4" class="h-full w-full object-cover group-hover:scale-110 transition duration-300" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between mb-3">
+                  <h3 class="text-lg font-semibold text-slate-100">Clients Personal Portfolio</h3>
+                  <a href="https://goodys-enterprise.vercel.app/" target="_blank" rel="noreferrer" class="text-teal-400 hover:text-teal-300 transition flex-shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                    </svg>
+                  </a>
+                </div>
+                <p class="text-sm text-slate-300 leading-relaxed">A responsive personal portfolio website for a client, showcasing their work and skills.</p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">HTML</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">CSS</span>
+                  <span class="text-xs bg-teal-500/15 text-teal-300 px-2 py-1 rounded">Javascript</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- View More Button -->
+          <div class="mt-8 flex justify-center">
+            <button id="view-more-btn" onclick="toggleProjects()" class="inline-flex items-center justify-center rounded-full border border-slate-700 px-6 py-3 text-sm font-semibold text-slate-200 transition hover:border-teal-300 hover:text-teal-300 hover:bg-teal-500/10">
+              View More Projects
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact form section -->
+      <section id="contact" class="mx-auto max-w-6xl px-4 py-16" data-aos="fade-right">
+        <div class="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-xl shadow-slate-950/20">
+          <h2 class="mb-8 text-3xl font-semibold text-slate-100 text-center">Contact</h2>
+          <form id="contact-form" class="grid gap-4 sm:grid-cols-2">
+            <label class="block">
+              <span class="mb-2 block text-sm font-medium text-slate-300">First name</span>
+              <input type="text" id="fname" name="fname" placeholder="Your name" required class="w-full rounded-2xl border border-slate-700 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-teal-300 focus:ring-2 focus:ring-teal-300/20" />
+            </label>
+            <label class="block">
+              <span class="mb-2 block text-sm font-medium text-slate-300">Last name</span>
+              <input type="text" id="lname" name="lname" placeholder="Your last name" class="w-full rounded-2xl border border-slate-700 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-teal-300 focus:ring-2 focus:ring-teal-300/20" />
+            </label>
+            <label class="block sm:col-span-2">
+              <span class="mb-2 block text-sm font-medium text-slate-300">Email</span>
+              <input type="email" id="email" name="email" placeholder="Your email" class="w-full rounded-2xl border border-slate-700 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-teal-300 focus:ring-2 focus:ring-teal-300/20" />
+            </label>
+            <label class="block sm:col-span-2">
+              <span class="mb-2 block text-sm font-medium text-slate-300">Subject</span>
+              <input type="text" id="subject" name="subject" placeholder="Subject" class="w-full rounded-2xl border border-slate-700 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-teal-300 focus:ring-2 focus:ring-teal-300/20" />
+            </label>
+            <label class="block sm:col-span-2">
+              <span class="mb-2 block text-sm font-medium text-slate-300">Message</span>
+              <textarea id="message" name="message" placeholder="Leave a message..." required class="h-40 w-full rounded-2xl border border-slate-700 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-teal-300 focus:ring-2 focus:ring-teal-300/20"></textarea>
+            </label>
+            <button type="submit" id="submit-btn" class="sm:col-span-2 inline-flex justify-center rounded-full bg-teal-400 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-teal-300">Submit</button>
+          </form>
+        </div>
+      </section>
+       <!-- Download Resume Modal -->
+    <div id="resumeModal" class="modal hidden fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4">
+      <div class="modal-content bg-slate-900 rounded-3xl border border-slate-800 p-6 sm:p-8 w-full max-w-md shadow-xl">
+        <h2 class="text-xl sm:text-2xl font-semibold text-slate-100 mb-3 sm:mb-4">Resume Download Complete</h2>
+        <p class="text-sm sm:text-base text-slate-300 mb-6 sm:mb-8">Please check your downloads to view</p>
+        <button class="w-full bg-teal-400 text-slate-950 font-semibold py-2 sm:py-3 rounded-full text-sm sm:text-base transition hover:bg-teal-300" onclick="closeResumeModal()">Okay</button>
+      </div>
+    </div>
+    </main>
+
+   
+
+    <footer class="border-t border-slate-800 bg-slate-950/90 py-8 text-center text-sm text-slate-500">
+      &copy; 2026 All Rights Reserved. Developed by <a href="#" class="text-teal-300 hover:text-teal-200">Samuel Nchege</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@3.0.0-beta.6/dist/aos.js"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
